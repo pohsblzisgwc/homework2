@@ -1,0 +1,5 @@
+pytest
+selenium>=4.17
+setuptools
+wheel
+# TODO: update the necessary requirements to develop this package
